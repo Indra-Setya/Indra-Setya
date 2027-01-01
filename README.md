@@ -100,12 +100,12 @@
 ### 📊 GitHub Activity & Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Indra-Setya&show_icons=true&theme=radical&hide_border=true&bg_color=14101A&title_color=E6002A&icon_color=E6002A&text_color=FFFFFF" alt="Indra Setya GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indra-Setya&layout=compact&theme=radical&hide_border=true&bg_color=14101A&title_color=E6002A&text_color=FFFFFF" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Indra-Setya&show_icons=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=14101A&title_color=E6002A&icon_color=E6002A&text_color=FFFFFF&v=20270101" alt="Indra Setya GitHub Stats" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Indra-Setya&layout=compact&theme=radical&hide_border=true&bg_color=14101A&title_color=E6002A&text_color=FFFFFF&v=20270101" alt="Top Languages" height="165" />
 </div>
 
 <div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Indra-Setya&theme=radical&hide_border=true&background=14101A&ring=E6002A&fire=E6002A&currStreakLabel=E6002A" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Indra-Setya&theme=radical&hide_border=true&background=14101A&ring=E6002A&fire=E6002A&currStreakLabel=E6002A&v=20270101" alt="GitHub Streak" />
 </div>
 
 ---
